@@ -1,0 +1,30 @@
+* {
+    background-color: #050505;
+    text-color: #18b832;
+    
+}
+
+window {
+    width: 400px;
+    height: 350px;
+    border-radius: 10px;
+    background-color: #050505;
+}
+
+mainbox {
+    padding: 20px;
+}
+
+listview {
+    spacing: 5px;
+}
+
+element {
+    padding: 5px;
+    border-radius: 3px;
+}
+
+element-text selected {
+    text-color: #ff0000;
+}
+
