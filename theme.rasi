@@ -1,5 +1,5 @@
 * {
-    background-color: #050505;
+    background-color: transparent;
     text-color: #18b832;
     
 }
@@ -8,7 +8,7 @@ window {
     width: 400px;
     height: 350px;
     border-radius: 10px;
-    background-color: #050505;
+    background-color: transparent;
 }
 
 mainbox {
